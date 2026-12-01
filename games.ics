@@ -26,155 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:espn-401914141@sports-feed
-DTSTAMP:20261002T113500Z
-DTSTART;TZID=America/New_York:20261002T073500
-DTEND;TZID=America/New_York:20261002T093500
-SUMMARY:⚽ China vs Palestine (Friendly)
-DESCRIPTION:China men's national team (home)\nFriendly\nhttps://www.espn.co
- m/soccer/match/_/gameId/401914141/palestine-china
-LOCATION:Chongqing Longxing Football Stadium\, Chongqing\, China PR
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401927858@sports-feed
-DTSTAMP:20261003T130000Z
-DTSTART;TZID=America/New_York:20261003T090000
-DTEND;TZID=America/New_York:20261003T110000
-SUMMARY:⚽ Auxerre vs Clermont Foot (Club Friendly)
-DESCRIPTION:AJ Auxerre (home)\nClub Friendly\nhttps://www.espn.com/soccer/m
- atch/_/gameId/401927858/clermont-foot-aj-auxerre
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401914127@sports-feed
-DTSTAMP:20261004T230000Z
-DTSTART;TZID=America/New_York:20261004T190000
-DTEND;TZID=America/New_York:20261004T213000
-SUMMARY:🏀 Nuggets vs Jazz (Preseason)
-DESCRIPTION:Denver Nuggets (home)\nPreseason\nhttps://www.espn.com/nba/game
- /_/gameId/401914127/jazz-nuggets
-LOCATION:CU Events Center\, Boulder\, CO
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401914140@sports-feed
-DTSTAMP:20261006T113500Z
-DTSTART;TZID=America/New_York:20261006T073500
-DTEND;TZID=America/New_York:20261006T093500
-SUMMARY:⚽ China vs Tajikistan (Friendly)
-DESCRIPTION:China men's national team (home)\nFriendly\nhttps://www.espn.co
- m/soccer/match/_/gameId/401914140/tajikistan-china
-LOCATION:Chongqing Longxing Football Stadium\, Chongqing\, China PR
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401914128@sports-feed
-DTSTAMP:20261007T010000Z
-DTSTART;TZID=America/New_York:20261006T210000
-DTEND;TZID=America/New_York:20261006T233000
-SUMMARY:🏀 Nuggets @ Jazz (Preseason)
-DESCRIPTION:Denver Nuggets (away)\nPreseason\nhttps://www.espn.com/nba/game
- /_/gameId/401914128/nuggets-jazz
-LOCATION:Delta Center\, Salt Lake City\, UT
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401914129@sports-feed
-DTSTAMP:20261008T020000Z
-DTSTART;TZID=America/New_York:20261007T220000
-DTEND;TZID=America/New_York:20261008T003000
-SUMMARY:🏀 Blazers vs Warriors (Preseason)
-DESCRIPTION:Portland Trail Blazers (home)\nPreseason\nhttps://www.espn.com/
- nba/game/_/gameId/401914129/warriors-trail-blazers
-LOCATION:Moda Center\, Portland\, OR
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401861472@sports-feed
-DTSTAMP:20261009T120000Z
-DTSTART;TZID=America/New_York:20261009T080000
-DTEND;TZID=America/New_York:20261009T100000
-SUMMARY:⚽ Zhejiang vs Shanghai Port (CSL)
-DESCRIPTION:Zhejiang Professional FC (home)\nCSL\nhttps://www.espn.com/socc
- er/match/_/gameId/401861472/shanghai-port-fc-zhejiang-professional-fc
-LOCATION:Yellow Dragon Sports Center Stadium\, Hangzhou\, China PR
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401876441@sports-feed
-DTSTAMP:20261011T151500Z
-DTSTART;TZID=America/New_York:20261011T111500
-DTEND;TZID=America/New_York:20261011T131500
-SUMMARY:⚽ Auxerre @ Rennes (Ligue 1)
-DESCRIPTION:AJ Auxerre (away)\nLigue 1\nhttps://www.espn.com/soccer/match/_
- /gameId/401876441/aj-auxerre-stade-rennais
-LOCATION:Roazhon Park\, Rennes\, France
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401908941@sports-feed
-DTSTAMP:20261012T010000Z
-DTSTART;TZID=America/New_York:20261011T210000
-DTEND;TZID=America/New_York:20261011T233000
-SUMMARY:🏀 Nuggets vs Bulls (Preseason)
-DESCRIPTION:Denver Nuggets (home)\nPreseason\nhttps://www.espn.com/nba/game
- /_/gameId/401908941/bulls-nuggets
-LOCATION:Ball Arena\, Denver\, CO
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401914130@sports-feed
-DTSTAMP:20261012T200000Z
-DTSTART;TZID=America/New_York:20261012T160000
-DTEND;TZID=America/New_York:20261012T183000
-SUMMARY:🏀 Blazers vs Lions (Preseason)
-DESCRIPTION:Portland Trail Blazers (home)\nPreseason\nhttps://www.espn.com/
- nba/game/_/gameId/401914130/lions-trail-blazers
-LOCATION:Moda Center\, Portland\, OR
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401901826@sports-feed
-DTSTAMP:20261014T020000Z
-DTSTART;TZID=America/New_York:20261013T220000
-DTEND;TZID=America/New_York:20261014T003000
-SUMMARY:🏀 Blazers @ Kings (Preseason)
-DESCRIPTION:Portland Trail Blazers (away)\nPreseason\nhttps://www.espn.com/
- nba/game/_/gameId/401901826/trail-blazers-kings
-LOCATION:Golden 1 Center\, Sacramento\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401918011@sports-feed
-DTSTAMP:20261015T023000Z
-DTSTART;TZID=America/New_York:20261014T223000
-DTEND;TZID=America/New_York:20261015T010000
-SUMMARY:🏀 Nuggets @ Clippers (Preseason)
-DESCRIPTION:Denver Nuggets (away)\nPreseason\nhttps://www.espn.com/nba/game
- /_/gameId/401918011/nuggets-clippers
-LOCATION:Intuit Dome\, Inglewood\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401898409@sports-feed
-DTSTAMP:20261017T020000Z
-DTSTART;TZID=America/New_York:20261016T220000
-DTEND;TZID=America/New_York:20261017T003000
-SUMMARY:🏀 Blazers @ Warriors (Preseason)
-DESCRIPTION:Portland Trail Blazers (away)\nPreseason\nhttps://www.espn.com/
- nba/game/_/gameId/401898409/trail-blazers-warriors
-LOCATION:Chase Center\, San Francisco\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401898719@sports-feed
-DTSTAMP:20261017T023000Z
-DTSTART;TZID=America/New_York:20261016T223000
-DTEND;TZID=America/New_York:20261017T010000
-SUMMARY:🏀 Nuggets @ Lakers (Preseason)
-DESCRIPTION:Denver Nuggets (away)\nPreseason\nhttps://www.espn.com/nba/game
- /_/gameId/401898719/nuggets-lakers
-LOCATION:crypto.com Arena\, Los Angeles\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-401861479@sports-feed
-DTSTAMP:20261017T120000Z
-DTSTART;TZID=America/New_York:20261017T080000
-DTEND;TZID=America/New_York:20261017T100000
-SUMMARY:⚽ Zhejiang @ Shandong (CSL)
-DESCRIPTION:Zhejiang Professional FC (away)\nCSL\nhttps://www.espn.com/socc
- er/match/_/gameId/401861479/zhejiang-professional-fc-shandong-taishan
-LOCATION:Jinan Olympic Sports Center Stadium\, Jinan\, China PR
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401876438@sports-feed
 DTSTAMP:20261018T151500Z
 DTSTART;TZID=America/New_York:20261018T111500
@@ -541,7 +392,7 @@ UID:espn-401926073@sports-feed
 DTSTAMP:20261115T220000Z
 DTSTART;TZID=America/New_York:20261115T170000
 DTEND;TZID=America/New_York:20261115T190000
-SUMMARY:🏀 Oregon vs Pepperdine
+SUMMARY:[Postponed] 🏀 Oregon vs Pepperdine
 DESCRIPTION:Oregon Ducks (home)\nNCAA\nhttps://www.espn.com/mens-college-ba
  sketball/game/_/gameId/401926073/pepperdine-oregon
 LOCATION:Matthew Knight Arena\, Eugene\, OR
@@ -698,9 +549,9 @@ LOCATION:Ball Arena\, Denver\, CO
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401915943@sports-feed
-DTSTAMP:20261125T033000Z
-DTSTART;TZID=America/New_York:20261124T223000
-DTEND;TZID=America/New_York:20261125T003000
+DTSTAMP:20261125T041800Z
+DTSTART;TZID=America/New_York:20261124T231800
+DTEND;TZID=America/New_York:20261125T011800
 SUMMARY:🏀 Oregon vs St John's
 DESCRIPTION:Oregon Ducks (away)\nNCAA · Players Era 16\nhttps://www.espn.c
  om/mens-college-basketball/game/_/gameId/401915943/oregon-st-johns
@@ -715,6 +566,28 @@ SUMMARY:🏀 Blazers vs Spurs
 DESCRIPTION:Portland Trail Blazers (home)\nNBA · NBA Cup - Group Play\nhtt
  ps://www.espn.com/nba/game/_/gameId/401909325/spurs-trail-blazers
 LOCATION:Moda Center\, Portland\, OR
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401920531@sports-feed
+DTSTAMP:20261127T045700Z
+DTSTART;TZID=America/New_York:20261126T235700
+DTEND;TZID=America/New_York:20261127T015700
+SUMMARY:🏀 Oregon vs Texas Tech
+DESCRIPTION:Oregon Ducks (neutral site)\nNCAA · Players Era 16\nhttps://ww
+ w.espn.com/mens-college-basketball/game/_/gameId/401920531/texas-tech-oreg
+ on
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401920532@sports-feed
+DTSTAMP:20261127T203000Z
+DTSTART;TZID=America/New_York:20261127T153000
+DTEND;TZID=America/New_York:20261127T173000
+SUMMARY:🏀 Oregon vs Maryland
+DESCRIPTION:Oregon Ducks (neutral site)\nNCAA · Players Era 16 - Seventh P
+ lace Game\nhttps://www.espn.com/mens-college-basketball/game/_/gameId/4019
+ 20532/maryland-oregon
+LOCATION:Michelob ULTRA Arena\, Las Vegas\, NV
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401909336@sports-feed
@@ -787,16 +660,6 @@ DESCRIPTION:Denver Nuggets (away)\nNBA\nhttps://www.espn.com/nba/game/_/gam
 LOCATION:Little Caesars Arena\, Detroit\, MI
 END:VEVENT
 BEGIN:VEVENT
-UID:espn-401910074@sports-feed
-DTSTAMP:20261202T030000Z
-DTSTART;TZID=America/New_York:20261201T220000
-DTEND;TZID=America/New_York:20261202T003000
-SUMMARY:🏀 Blazers vs Timberwolves
-DESCRIPTION:Portland Trail Blazers (home)\nNBA\nhttps://www.espn.com/nba/ga
- me/_/gameId/401910074/timberwolves-trail-blazers
-LOCATION:Moda Center\, Portland\, OR
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401921875@sports-feed
 DTSTAMP:20261202T030000Z
 DTSTART;TZID=America/New_York:20261201T220000
@@ -805,6 +668,16 @@ SUMMARY:🏀 Oregon @ UCLA
 DESCRIPTION:Oregon Ducks (away)\nNCAA\nhttps://www.espn.com/mens-college-ba
  sketball/game/_/gameId/401921875/oregon-ucla
 LOCATION:Pauley Pavilion\, Los Angeles\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910074@sports-feed
+DTSTAMP:20261202T040000Z
+DTSTART;TZID=America/New_York:20261201T230000
+DTEND;TZID=America/New_York:20261202T013000
+SUMMARY:🏀 Blazers vs Timberwolves
+DESCRIPTION:Portland Trail Blazers (home)\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910074/timberwolves-trail-blazers
+LOCATION:Moda Center\, Portland\, OR
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401911037@sports-feed
@@ -855,5 +728,226 @@ SUMMARY:🏀 Oregon vs USC
 DESCRIPTION:Oregon Ducks (home)\nNCAA\nhttps://www.espn.com/mens-college-ba
  sketball/game/_/gameId/401921880/usc-oregon
 LOCATION:Matthew Knight Arena\, Eugene\, OR
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401909453@sports-feed
+DTSTAMP:20261206T030000Z
+DTSTART;TZID=America/New_York:20261205T220000
+DTEND;TZID=America/New_York:20261206T003000
+SUMMARY:🏀 Blazers vs Grizzlies
+DESCRIPTION:Portland Trail Blazers (home)\nNBA · NBA Cup - Quarterfinals\n
+ https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers
+LOCATION:Moda Center\, Portland\, OR
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401909732@sports-feed
+DTSTAMP:20261206T180000Z
+DTSTART;TZID=America/New_York:20261206T130000
+DTEND;TZID=America/New_York:20261206T150000
+SUMMARY:🏀 UMass vs Wake Forest
+DESCRIPTION:UMass Minutemen (neutral site)\nNCAA · 2026 MGM Springfield Ba
+ sketball Hall of Fame Classic\nhttps://www.espn.com/mens-college-basketbal
+ l/game/_/gameId/401909732/wake-forest-umass
+LOCATION:MassMutual Center\, Springfield\, MA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401937102@sports-feed
+DTSTAMP:20261207T020000Z
+DTSTART;TZID=America/New_York:20261206T210000
+DTEND;TZID=America/New_York:20261206T233000
+SUMMARY:🏀 Nuggets vs Kings
+DESCRIPTION:Denver Nuggets (home)\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401937102/kings-nuggets
+LOCATION:Ball Arena\, Denver\, CO
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401911044@sports-feed
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/New_York:20261209T190000
+DTEND;TZID=America/New_York:20261209T210000
+SUMMARY:🏀 UMass vs W Michigan
+DESCRIPTION:UMass Minutemen (home)\nNCAA\nhttps://www.espn.com/mens-college
+ -basketball/game/_/gameId/401911044/w-michigan-umass
+LOCATION:Mullins Center\, Amherst\, MA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401937114@sports-feed
+DTSTAMP:20261211T030000Z
+DTSTART;TZID=America/New_York:20261210T220000
+DTEND;TZID=America/New_York:20261211T003000
+SUMMARY:🏀 Nuggets @ Warriors
+DESCRIPTION:Denver Nuggets (away)\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401937114/nuggets-warriors
+LOCATION:Chase Center\, San Francisco\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401876375@sports-feed
+DTSTAMP:20261211T194500Z
+DTSTART;TZID=America/New_York:20261211T144500
+DTEND;TZID=America/New_York:20261211T164500
+SUMMARY:⚽ Auxerre vs Toulouse (Ligue 1)
+DESCRIPTION:AJ Auxerre (home)\nLigue 1\nhttps://www.espn.com/soccer/match/_
+ /gameId/401876375/toulouse-aj-auxerre
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401926074@sports-feed
+DTSTAMP:20261212T210000Z
+DTSTART;TZID=America/New_York:20261212T160000
+DTEND;TZID=America/New_York:20261212T180000
+SUMMARY:🏀 Oregon vs Indiana St
+DESCRIPTION:Oregon Ducks (home)\nNCAA\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401926074/indiana-st-oregon
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401911051@sports-feed
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=America/New_York:20261212T190000
+DTEND;TZID=America/New_York:20261212T210000
+SUMMARY:🏀 UMass @ Kent State
+DESCRIPTION:UMass Minutemen (away)\nNCAA\nhttps://www.espn.com/mens-college
+ -basketball/game/_/gameId/401911051/umass-kent-state
+LOCATION:M.A.C. Center\, Kent\, OH
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910096@sports-feed
+DTSTAMP:20261213T023000Z
+DTSTART;TZID=America/New_York:20261212T213000
+DTEND;TZID=America/New_York:20261213T000000
+SUMMARY:🏀 Nuggets @ Jazz
+DESCRIPTION:Denver Nuggets (away)\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910096/nuggets-jazz
+LOCATION:Delta Center\, Salt Lake City\, UT
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910097@sports-feed
+DTSTAMP:20261213T030000Z
+DTSTART;TZID=America/New_York:20261212T220000
+DTEND;TZID=America/New_York:20261213T003000
+SUMMARY:🏀 Blazers vs Hawks
+DESCRIPTION:Portland Trail Blazers (home)\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910097/hawks-trail-blazers
+LOCATION:Moda Center\, Portland\, OR
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910116@sports-feed
+DTSTAMP:20261216T040000Z
+DTSTART;TZID=America/New_York:20261215T230000
+DTEND;TZID=America/New_York:20261216T013000
+SUMMARY:🏀 Blazers vs Nuggets
+DESCRIPTION:Portland Trail Blazers (home)\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910116/nuggets-trail-blazers
+LOCATION:Moda Center\, Portland\, OR
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401926075@sports-feed
+DTSTAMP:20261217T033000Z
+DTSTART;TZID=America/New_York:20261216T223000
+DTEND;TZID=America/New_York:20261217T003000
+SUMMARY:🏀 Oregon vs Southern
+DESCRIPTION:Oregon Ducks (home)\nNCAA\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401926075/southern-oregon
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910130@sports-feed
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=America/New_York:20261217T190000
+DTEND;TZID=America/New_York:20261217T213000
+SUMMARY:🏀 Blazers @ Pacers
+DESCRIPTION:Portland Trail Blazers (away)\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910130/trail-blazers-pacers
+LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910132@sports-feed
+DTSTAMP:20261218T020000Z
+DTSTART;TZID=America/New_York:20261217T210000
+DTEND;TZID=America/New_York:20261217T233000
+SUMMARY:🏀 Nuggets vs Hawks
+DESCRIPTION:Denver Nuggets (home)\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910132/hawks-nuggets
+LOCATION:Ball Arena\, Denver\, CO
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401911059@sports-feed
+DTSTAMP:20261219T180000Z
+DTSTART;TZID=America/New_York:20261219T130000
+DTEND;TZID=America/New_York:20261219T150000
+SUMMARY:🏀 UMass vs Stonehill
+DESCRIPTION:UMass Minutemen (home)\nNCAA\nhttps://www.espn.com/mens-college
+ -basketball/game/_/gameId/401911059/stonehill-umass
+LOCATION:Mullins Center\, Amherst\, MA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401937564@sports-feed
+DTSTAMP:20261219T200000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:⚽ Auxerre @ Cosnoise (Coupe de France) · time TBD
+DESCRIPTION:AJ Auxerre (away)\nCoupe de France\nhttps://www.espn.com/soccer
+ /match/_/gameId/401937564/aj-auxerre-union-cosnoise
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910145@sports-feed
+DTSTAMP:20261219T230000Z
+DTSTART;TZID=America/New_York:20261219T180000
+DTEND;TZID=America/New_York:20261219T203000
+SUMMARY:🏀 Blazers @ Hornets
+DESCRIPTION:Portland Trail Blazers (away)\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910145/trail-blazers-hornets
+LOCATION:Spectrum Center\, Charlotte\, NC
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910148@sports-feed
+DTSTAMP:20261220T020000Z
+DTSTART;TZID=America/New_York:20261219T210000
+DTEND;TZID=America/New_York:20261219T233000
+SUMMARY:🏀 Nuggets vs Lakers
+DESCRIPTION:Denver Nuggets (home)\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910148/lakers-nuggets
+LOCATION:Ball Arena\, Denver\, CO
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401925920@sports-feed
+DTSTAMP:20261220T213000Z
+DTSTART;TZID=America/New_York:20261220T163000
+DTEND;TZID=America/New_York:20261220T183000
+SUMMARY:🏀 Oregon vs Portland St
+DESCRIPTION:Oregon Ducks (home)\nNCAA\nhttps://www.espn.com/mens-college-ba
+ sketball/game/_/gameId/401925920/portland-st-oregon
+LOCATION:Matthew Knight Arena\, Eugene\, OR
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401911060@sports-feed
+DTSTAMP:20261221T160000Z
+DTSTART;TZID=America/New_York:20261221T110000
+DTEND;TZID=America/New_York:20261221T130000
+SUMMARY:🏀 UMass vs UMass Boston
+DESCRIPTION:UMass Minutemen (home)\nNCAA\nhttps://www.espn.com/mens-college
+ -basketball/game/_/gameId/401911060/umass-boston-umass
+LOCATION:Mullins Center\, Amherst\, MA
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910162@sports-feed
+DTSTAMP:20261222T003000Z
+DTSTART;TZID=America/New_York:20261221T193000
+DTEND;TZID=America/New_York:20261221T220000
+SUMMARY:🏀 Blazers @ Nets
+DESCRIPTION:Portland Trail Blazers (away)\nNBA\nhttps://www.espn.com/nba/ga
+ me/_/gameId/401910162/trail-blazers-nets
+LOCATION:Barclays Center\, Brooklyn\, NY
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401910168@sports-feed
+DTSTAMP:20261222T033000Z
+DTSTART;TZID=America/New_York:20261221T223000
+DTEND;TZID=America/New_York:20261222T010000
+SUMMARY:🏀 Nuggets @ Clippers
+DESCRIPTION:Denver Nuggets (away)\nNBA\nhttps://www.espn.com/nba/game/_/gam
+ eId/401910168/nuggets-clippers
+LOCATION:Intuit Dome\, Inglewood\, CA
 END:VEVENT
 END:VCALENDAR
